@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+junit.xml
+test-report.json
+submissions.json
+
+junit.xml
+report.json
+test-report.json
+submissions.json
